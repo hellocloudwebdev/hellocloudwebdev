@@ -207,6 +207,7 @@ If you're building something interesting, exploring a technical idea, or looking
 - **Portfolio:** [neerajsingh.me](https://neerajsingh.me)
 - **GitHub:** [@Hellocloudwebdev](https://github.com/Hellocloudwebdev)
 - **LinkedIn:** [Neeraj Singh](https://www.linkedin.com/in/neeraj-singh/)
+- **Buy Me a Coffee:** [neerajdeve](https://buymeacoffee.com/neerajdeve)
 
 ---
 
@@ -222,6 +223,10 @@ If you're building something interesting, exploring a technical idea, or looking
 
 <div align="center">
 
+### ☕ Support My Work
 
+If you enjoy my open-source projects or find them helpful, consider buying me a coffee!
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-neerajdeve-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/neerajdeve)
 
 </div>
